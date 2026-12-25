@@ -33,3 +33,5 @@ __pycache__/
 
 # Screenshots (local dev only)
 docs/screenshots/*.png
+
+*.tsbuildinfo

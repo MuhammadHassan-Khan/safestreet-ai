@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Production
+build/
+.next/
+
+# Environment Variables (keep examples)
+.env
+.env.local
+!.env.example
+!.env.local.example
+!.frontend/.env.local.example
+
+# SQLite / Uploads
+safestreets.db
+safestreets.db-*
+uploads/
+
+# IDE / Runtime
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+# next types
+.next/types/
+
+# Tooling artifacts (not part of the project)
+.github/
+
+# Screenshots (local dev only)
+docs/screenshots/*.png
